@@ -1,0 +1,97 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Aaron\\Downloads\\Assignment2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B5529B4B-8A73-4F32-AE51-6C7C91C35FDE}|Assignment2\\Assignment2.csproj|c:\\users\\aaron\\downloads\\assignment2\\assignment2\\database\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5529B4B-8A73-4F32-AE51-6C7C91C35FDE}|Assignment2\\Assignment2.csproj|solutionrelative:assignment2\\database\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5529B4B-8A73-4F32-AE51-6C7C91C35FDE}|Assignment2\\Assignment2.csproj|c:\\users\\aaron\\downloads\\assignment2\\assignment2\\entities\\song.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5529B4B-8A73-4F32-AE51-6C7C91C35FDE}|Assignment2\\Assignment2.csproj|solutionrelative:assignment2\\entities\\song.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5529B4B-8A73-4F32-AE51-6C7C91C35FDE}|Assignment2\\Assignment2.csproj|c:\\users\\aaron\\downloads\\assignment2\\assignment2\\entities\\artist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5529B4B-8A73-4F32-AE51-6C7C91C35FDE}|Assignment2\\Assignment2.csproj|solutionrelative:assignment2\\entities\\artist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5529B4B-8A73-4F32-AE51-6C7C91C35FDE}|Assignment2\\Assignment2.csproj|c:\\users\\aaron\\downloads\\assignment2\\assignment2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5529B4B-8A73-4F32-AE51-6C7C91C35FDE}|Assignment2\\Assignment2.csproj|solutionrelative:assignment2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Aaron\\Downloads\\Assignment2\\Assignment2\\Database\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Assignment2\\Database\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Aaron\\Downloads\\Assignment2\\Assignment2\\Database\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Assignment2\\Database\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T15:51:02.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Song.cs",
+              "DocumentMoniker": "C:\\Users\\Aaron\\Downloads\\Assignment2\\Assignment2\\Entities\\Song.cs",
+              "RelativeDocumentMoniker": "Assignment2\\Entities\\Song.cs",
+              "ToolTip": "C:\\Users\\Aaron\\Downloads\\Assignment2\\Assignment2\\Entities\\Song.cs",
+              "RelativeToolTip": "Assignment2\\Entities\\Song.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T15:50:44.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Artist.cs",
+              "DocumentMoniker": "C:\\Users\\Aaron\\Downloads\\Assignment2\\Assignment2\\Entities\\Artist.cs",
+              "RelativeDocumentMoniker": "Assignment2\\Entities\\Artist.cs",
+              "ToolTip": "C:\\Users\\Aaron\\Downloads\\Assignment2\\Assignment2\\Entities\\Artist.cs",
+              "RelativeToolTip": "Assignment2\\Entities\\Artist.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T15:50:43.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Aaron\\Downloads\\Assignment2\\Assignment2\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment2\\Program.cs",
+              "ToolTip": "C:\\Users\\Aaron\\Downloads\\Assignment2\\Assignment2\\Program.cs",
+              "RelativeToolTip": "Assignment2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T15:47:57.192Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
